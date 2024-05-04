@@ -1,6 +1,6 @@
 package com.code.controller;
 
-import static com.code.commonutils.LoggerUtils.log;
+import static com.code.utils.common.LoggerUtils.log;
 
 import java.time.LocalDate;
 
